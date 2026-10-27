@@ -231,3 +231,22 @@ nav a {
     color: #555;
 
 }
+
+/* Dropdown and textarea styling */
+
+.form-card select,
+.form-card textarea {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    box-sizing: border-box;
+
+}
