@@ -198,15 +198,36 @@ nav a {
 
 .form-card textarea,
 .form-card select {
-
     width: 100%;
-
     padding: 10px;
-
     border: 1px solid #ccc;
-
     border-radius: 6px;
-
     box-sizing: border-box;
+
+}
+
+/* Activity Page Styling */
+
+
+.activity-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+
+}
+
+.activity-item {
+    background-color: #f8fafc;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+
+}
+
+
+
+.activity-item p {
+    margin-bottom: 0;
+    color: #555;
 
 }
