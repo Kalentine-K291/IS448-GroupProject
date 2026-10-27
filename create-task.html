@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow - Create Task</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+<header>
+
+    <h1>TaskFlow</h1>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="create-task.html">Create Task</a>
+        <a href="comments.html">Activity</a>
+        <a href="index.html">Logout</a>
+    </nav>
+
+</header>
+
+<main>
+<section class="login-container">
+
+<div class="form-card">
+
+
+<h2>Create New Task</h2>
+
+<p>
+Add details for your new task.
+</p>
+<form action="dashboard.html">
+
+
+<label for="task-name">
+Task Name
+</label>
+
+<input
+type="text"
+id="task-name"
+name="task-name"
+required>
+
+<label for="description">
+Description
+</label>
+
+<textarea
+id="description"
+name="description"
+rows="5"
+required></textarea>
+
+<label for="assigned">
+Assign To
+</label>
+
+<select id="assigned" name="assigned">
+
+<option>
+Team Member 1
+</option>
+
+<option>
+Team Member 2
+</option>
+
+<option>
+Team Member 3
+</option>
+
+</select>
+
+<label for="due-date">
+Due Date
+</label>
+
+<input
+type="date"
+id="due-date"
+name="due-date">
+
+
+<label for="priority">
+Priority
+</label>
+
+<select id="priority" name="priority">
+
+<option>
+High
+</option>
+
+<option>
+Medium
+</option>
+
+<option>
+Low
+</option>
+
+</select>
+
+<label for="status">
+Status
+</label>
+
+<select id="status" name="status">
+
+<option>
+To Do
+</option>
+
+<option>
+In Progress
+</option>
+
+<option>
+Completed
+</option>
+
+</select>
+
+<button type="submit">
+Create Task
+</button>
+
+</form>
+
+</div>
+
+</section>
+</main>
+
+</body>
+</html>
