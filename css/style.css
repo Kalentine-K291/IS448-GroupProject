@@ -47,3 +47,70 @@ nav a {
     border-radius:10px;
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
 }
+
+/* Login/Register Form Styling */
+
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+
+}
+
+.form-card {
+    background-color: white;
+    width: 350px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+}
+
+.form-card h2 {
+    text-align: center;
+
+}
+
+.form-card p {
+    text-align: center;
+    color: #555;
+
+}
+
+.form-card label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+
+}
+
+
+
+.form-card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+
+}
+
+.form-card button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+
+.form-card button:hover {
+    background-color: #1D4ED8;
+
+}
