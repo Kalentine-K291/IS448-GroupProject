@@ -13,133 +13,123 @@
 </head>
 
 <body>
-<header>
+    <header>
 
-    <h1>TaskFlow</h1>
+        <h1>TaskFlow</h1>
 
-    <nav>
-        <a href="dashboard.html">Dashboard</a>
-        <a href="create-task.html">Create Task</a>
-        <a href="comments.html">Activity</a>
-        <a href="index.html">Logout</a>
-    </nav>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="create-task.html">Create Task</a>
+            <a href="comments.html">Activity</a>
+            <a href="index.html">Logout</a>
+        </nav>
 
-</header>
+    </header>
 
-<main>
-<section class="login-container">
+    <main>
+        <section class="login-container">
 
-<div class="form-card">
-
-
-<h2>Create New Task</h2>
-
-<p>
-Add details for your new task.
-</p>
-<form action="dashboard.html">
+            <div class="form-card">
 
 
-<label for="task-name">
-Task Name
-</label>
+                <h2>Create New Task</h2>
 
-<input
-type="text"
-id="task-name"
-name="task-name"
-required>
-
-<label for="description">
-Description
-</label>
-
-<textarea
-id="description"
-name="description"
-rows="5"
-required></textarea>
-
-<label for="assigned">
-Assign To
-</label>
-
-<select id="assigned" name="assigned">
-
-<option>
-Team Member 1
-</option>
-
-<option>
-Team Member 2
-</option>
-
-<option>
-Team Member 3
-</option>
-
-</select>
-
-<label for="due-date">
-Due Date
-</label>
-
-<input
-type="date"
-id="due-date"
-name="due-date">
+                <p>
+                    Add details for your new task.
+                </p>
+                <form action="dashboard.html">
 
 
-<label for="priority">
-Priority
-</label>
+                    <label for="task-name">
+                        Task Name
+                    </label>
 
-<select id="priority" name="priority">
+                    <input type="text" id="task-name" name="task-name" required>
 
-<option>
-High
-</option>
+                    <label for="description">
+                        Description
+                    </label>
 
-<option>
-Medium
-</option>
+                    <textarea id="description" name="description" rows="5" required></textarea>
 
-<option>
-Low
-</option>
+                    <label for="assigned">
+                        Assign To
+                    </label>
 
-</select>
+                    <select id="assigned" name="assigned">
 
-<label for="status">
-Status
-</label>
+                        <option>
+                            Team Member 1
+                        </option>
 
-<select id="status" name="status">
+                        <option>
+                            Team Member 2
+                        </option>
 
-<option>
-To Do
-</option>
+                        <option>
+                            Team Member 3
+                        </option>
 
-<option>
-In Progress
-</option>
+                    </select>
 
-<option>
-Completed
-</option>
+                    <label for="due-date">
+                        Due Date
+                    </label>
 
-</select>
+                    <input type="date" id="due-date" name="due-date">
 
-<button type="submit">
-Create Task
-</button>
 
-</form>
+                    <label for="priority">
+                        Priority
+                    </label>
 
-</div>
+                    <select id="priority" name="priority">
 
-</section>
-</main>
+                        <option>
+                            High
+                        </option>
+
+                        <option>
+                            Medium
+                        </option>
+
+                        <option>
+                            Low
+                        </option>
+
+                    </select>
+
+                    <label for="status">
+                        Status
+                    </label>
+
+                    <select id="status" name="status">
+
+                        <option>
+                            To Do
+                        </option>
+
+                        <option>
+                            In Progress
+                        </option>
+
+                        <option>
+                            Completed
+                        </option>
+
+                    </select>
+
+                    <button type="submit">
+                        Create Task
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+    </main>
 
 </body>
+
 </html>
