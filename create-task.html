@@ -1,135 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>TaskFlow - Create Task</title>
-
+    <title>TaskFlow | Add Task</title>
     <link rel="stylesheet" href="css/style.css">
-
 </head>
-
 <body>
-    <header>
-
-        <h1>TaskFlow</h1>
-
-        <nav>
-            <a href="dashboard.html">Dashboard</a>
-            <a href="create-task.html">Create Task</a>
-            <a href="comments.html">Activity</a>
-            <a href="index.html">Logout</a>
-        </nav>
-
+    <header class="site-header">
+        <div class="header-inner">
+            <h1>TaskFlow</h1>
+            <nav aria-label="Main navigation">
+                <a href="index.html">My Tasks</a>
+                <a href="create-task.html" aria-current="page">Add Task</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section class="login-container">
-
-            <div class="form-card">
-
-
-                <h2>Create New Task</h2>
-
-                <p>
-                    Add details for your new task.
-                </p>
-                <form action="dashboard.html">
-
-
-                    <label for="task-name">
-                        Task Name
-                    </label>
-
-                    <input type="text" id="task-name" name="task-name" required>
-
-                    <label for="description">
-                        Description
-                    </label>
-
-                    <textarea id="description" name="description" rows="5" required></textarea>
-
-                    <label for="assigned">
-                        Assign To
-                    </label>
-
-                    <select id="assigned" name="assigned">
-
-                        <option>
-                            Team Member 1
-                        </option>
-
-                        <option>
-                            Team Member 2
-                        </option>
-
-                        <option>
-                            Team Member 3
-                        </option>
-
-                    </select>
-
-                    <label for="due-date">
-                        Due Date
-                    </label>
-
-                    <input type="date" id="due-date" name="due-date">
-
-
-                    <label for="priority">
-                        Priority
-                    </label>
-
-                    <select id="priority" name="priority">
-
-                        <option>
-                            High
-                        </option>
-
-                        <option>
-                            Medium
-                        </option>
-
-                        <option>
-                            Low
-                        </option>
-
-                    </select>
-
-                    <label for="status">
-                        Status
-                    </label>
-
-                    <select id="status" name="status">
-
-                        <option>
-                            To Do
-                        </option>
-
-                        <option>
-                            In Progress
-                        </option>
-
-                        <option>
-                            Completed
-                        </option>
-
-                    </select>
-
-                    <button type="submit">
-                        Create Task
-                    </button>
-
-                </form>
-
+    <main class="container narrow">
+        <section class="page-heading">
+            <div>
+                <h2>Add Task</h2>
+                <p>Enter the details for a new task.</p>
             </div>
+        </section>
 
+        <section class="panel">
+            <form action="create-task.php" method="post">
+                <div class="form-field">
+                    <label for="task_name">Task Name <span aria-hidden="true">*</span></label>
+                    <input id="task_name" name="task_name" type="text" maxlength="150" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="description">Description (optional)</label>
+                    <textarea id="description" name="description" rows="4"></textarea>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="priority">Priority</label>
+                        <select id="priority" name="priority">
+                            <option value="low">Low</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="high">High</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="due_date">Due Date (optional)</label>
+                        <input id="due_date" name="due_date" type="date">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button class="button" type="submit">Save Task</button>
+                    <a class="button button-secondary" href="index.html">Cancel</a>
+                </div>
+            </form>
         </section>
     </main>
-
 </body>
-
 </html>
