@@ -6,35 +6,77 @@
     <title>TaskFlow | My Tasks</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <header class="site-header">
-        <div class="header-inner">
-            <h1>TaskFlow</h1>
-            <nav aria-label="Main navigation">
-                <a href="index.html" aria-current="page">My Tasks</a>
-                <a href="create-task.html">Add Task</a>
-            </nav>
+
+<header class="site-header">
+    <div class="header-inner">
+        <h1>TaskFlow</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">My Tasks</a>
+            <a href="create-task.html">Add Task</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="page-heading">
+        <div>
+            <h2>My Tasks</h2>
+            <p>View and manage your to-do list.</p>
         </div>
-    </header>
 
-    <main class="container">
-        <section class="page-heading">
-            <div>
-                <h2>My Tasks</h2>
-                <p>View and manage your to-do list.</p>
+        <a class="button" href="create-task.html">
+            + Add Task
+        </a>
+    </section>
+
+    <section class="panel">
+
+        <h3>Task List</h3>
+
+        <div class="task-list">
+
+            <div class="task-card">
+                <h4>Design Login Page</h4>
+                <p>Priority: High</p>
+                <p>Due: November 15</p>
+
+                <div class="task-actions">
+                    <a href="create-task.html" class="button">Edit</a>
+                    <button class="button button-danger">Delete</button>
+                </div>
             </div>
-            <a class="button" href="create-task.html">+ Add Task</a>
-        </section>
 
-        <section class="panel" aria-labelledby="task-list-heading">
-            <h3 id="task-list-heading">Task List</h3>
+            <div class="task-card">
+                <h4>Create Database Schema</h4>
+                <p>Priority: Medium</p>
+                <p>Due: November 18</p>
 
-            <div id="task-list" class="task-list">
-                <p class="empty-state">No tasks to display yet.</p>
+                <div class="task-actions">
+                    <a href="create-task.html" class="button">Edit</a>
+                    <button class="button button-danger">Delete</button>
+                </div>
             </div>
 
+            <div class="task-card">
+                <h4>Write Project Documentation</h4>
+                <p>Priority: Low</p>
+                <p>Due: November 25</p>
 
-        </section>
-    </main>
+                <div class="task-actions">
+                    <a href="create-task.html" class="button">Edit</a>
+                    <button class="button button-danger">Delete</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
 </body>
 </html>
