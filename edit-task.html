@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Edit Task</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <h1>TaskFlow</h1>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="create-task.html">Create Task</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container narrow">
+
+        <section class="page-heading">
+            <div>
+                <h2>Edit: Test Task 1</h2>
+                <p>Update the details of your existing task.</p>
+            </div>
+        </section>
+
+        <section class="panel">
+
+            <form action="php/process-request.php" method="POST">
+                <input type="hidden" name="action" value="edit">
+                <!--<input type="hidden" name="task_id" value="1">-->
+
+                <div class="form-field">
+                    <label for="task_name">Task Name *</label>
+
+                    <input type="text"
+                           id="task_name"
+                           name="task_name"
+                           value="Test Task 1"
+                           required>
+                </div>
+
+                <div class="form-field">
+                    <label for="description">Description (optional)</label>
+
+                    <textarea id="description"
+                              name="description"
+                              rows="4"></textarea>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-field">
+                        <label for="priority">Priority</label>
+
+                        <select id="priority" name="priority">
+                            <option value="low">Low</option>
+                            <option value="medium">Medium</option>
+                            <option value="high" selected>High</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="due_date">Due Date (optional)</label>
+
+                        <input type="date"
+                               id="due_date"
+                               name="due_date"
+                               value="2023-10-15">
+                    </div>
+
+                </div>
+
+                <div class="form-field">
+                    <label for="status">Status</label>
+
+                    <select id="status" name="status">
+                        <option value="todo" selected>To Do</option>
+                        <option value="in_progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+
+                <div class="form-actions">
+
+                    <button type="submit" class="button">
+                        Save Changes
+                    </button>
+
+                    <a href="index.html"
+                       class="button button-secondary">
+                        Cancel
+                    </a>
+
+                </div>
+
+            </form>
+
+        </section>
+    </main>
+</body>
+</html>

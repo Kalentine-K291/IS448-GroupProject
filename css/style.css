@@ -130,9 +130,22 @@ nav a {
     cursor: pointer;
     font-size: 14px;
 }
+.delete-button {
+    background-color: #DC2626;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
 
 .button:hover {
     background-color: #1D4ED8;
+}
+.delete-button:hover {
+    background-color: #B91C1C;
 }
 
 .button-secondary {

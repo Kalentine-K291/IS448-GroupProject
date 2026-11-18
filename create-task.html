@@ -26,7 +26,8 @@
         </section>
 
         <section class="panel">
-            <form action="create-task.php" method="post">
+            <form action="php/process-request.php" method="post">
+                <input type="hidden" name="action" value="create">
                 <div class="form-field">
                     <label for="task_name">Task Name <span aria-hidden="true">*</span></label>
                     <input id="task_name" name="task_name" type="text" maxlength="150" required>
@@ -50,6 +51,15 @@
                         <label for="due_date">Due Date (optional)</label>
                         <input id="due_date" name="due_date" type="date">
                     </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="status">Status</label>
+
+                    <select id="status" name="status">
+                        <option value="todo" selected>To Do</option>
+                        <option value="in_progress">In Progress</option>
+                    </select>
                 </div>
 
                 <div class="form-actions">
