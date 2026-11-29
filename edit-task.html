@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -17,7 +16,7 @@
             <h1>TaskFlow</h1>
 
             <nav>
-                <a href="index.html">Dashboard</a>
+                <a href="index.php">Dashboard</a>
                 <a href="create-task.html">Create Task</a>
             </nav>
         </div>
@@ -36,7 +35,7 @@
 
             <form action="php/process-request.php" method="POST">
                 <input type="hidden" name="action" value="edit">
-                <!--<input type="hidden" name="task_id" value="1">-->
+                <input type="hidden" name="task_id" value="2">
 
                 <div class="form-field">
                     <label for="task_name">Task Name *</label>
@@ -95,7 +94,7 @@
                         Save Changes
                     </button>
 
-                    <a href="index.html"
+                    <a href="index.php"
                        class="button button-secondary">
                         Cancel
                     </a>
